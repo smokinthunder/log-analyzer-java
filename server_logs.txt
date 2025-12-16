@@ -1,0 +1,5 @@
+2025-01-01 10:00:00 [INFO] User logged in
+2025-01-01 10:00:01 [ERROR] Database connection lost
+2025-01-01 10:00:02 [INFO] Data saved
+2025-01-01 10:00:03 [ERROR] Request Timeout
+2025-01-01 10:00:04 [ERROR] Database connection lost
